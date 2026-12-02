@@ -161,7 +161,7 @@ function Contact() {
     "@type": "VeterinaryCare",
     "name": "MrigAayuvets",
     "description": "Contact MrigAayuvets for veterinary services in Mumbai. 24/7 emergency care, home visits, expert vets. Call +91 8208657969.",
-    "url": "https://mrigaayuvets.in/contact",
+    "url": "https://mrigaayuvets.com/contact",
     "telephone": "+918208657969",
     "email": "mrigaayuvets2025@gmail.com",
     "address": {
@@ -195,7 +195,7 @@ function Contact() {
         <meta property="og:title" content="Contact MrigAayuvets | 24/7 Emergency Veterinary Care Mumbai" />
         <meta property="og:description" content="Get in touch with Mumbai\'s trusted veterinary service. Emergency care available 24/7. Call +91 8208657969." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.in/contact" />
+        <meta property="og:url" content="https://mrigaayuvets.com/contact" />
 
         {/* Structured Data */}
         <script type="application/ld+json">
@@ -203,7 +203,7 @@ function Contact() {
         </script>
 
         {/* Canonical URL */}
-        <link rel="canonical" href="https://mrigaayuvets.in/contact" />
+        <link rel="canonical" href="https://mrigaayuvets.com/contact" />
       </Helmet>
 
       <Navbar />

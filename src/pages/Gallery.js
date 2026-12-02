@@ -152,7 +152,7 @@ function Gallery() {
     "@type": "ImageGallery",
     "name": "MrigAayuvets Pet Gallery",
     "description": "Photo gallery of happy pets treated at MrigAayuvets Mumbai.",
-    "url": "https://mrigaayuvets.in/gallery"
+    "url": "https://mrigaayuvets.com/gallery"
   };
 
   return (
@@ -164,9 +164,9 @@ function Gallery() {
         <meta property="og:title" content="Pet Gallery | MrigAayuvets Happy Patients" />
         <meta property="og:description" content="See our happy and healthy pet patients. Professional veterinary care in Mumbai." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.in/gallery" />
+        <meta property="og:url" content="https://mrigaayuvets.com/gallery" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
-        <link rel="canonical" href="https://mrigaayuvets.in/gallery" />
+        <link rel="canonical" href="https://mrigaayuvets.com/gallery" />
       </Helmet>
 
       <Navbar />

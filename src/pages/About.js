@@ -131,7 +131,7 @@ function About() {
     '@type': 'VeterinaryCare',
     name: 'MrigAayuvets',
     description: 'Compassionate veterinary care and convenient home visits for pets in Mumbai.',
-    url: 'https://mrigaayuvets.in/about',
+    url: 'https://mrigaayuvets.com/about',
     telephone: '+918208657969',
     address: {
       '@type': 'PostalAddress',
@@ -147,7 +147,7 @@ function About() {
         <title>About MrigAayuvets | Compassionate Veterinary Care in Mumbai</title>
         <meta name="description" content="Learn about MrigAayuvets, our veterinary team, values and convenient home-visit pet care in Mumbai." />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
-        <link rel="canonical" href="https://mrigaayuvets.in/about" />
+        <link rel="canonical" href="https://mrigaayuvets.com/about" />
       </Helmet>
 
       <Navbar />

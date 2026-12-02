@@ -17,7 +17,7 @@ function Services() {
     "@context": "https://schema.org",
     "@type": "VeterinaryCare",
     "name": "MrigAayuvets - Veterinary Services Mumbai",
-    "image": "https://mrigaayuvets.in/images/logo.png",
+    "image": "https://mrigaayuvets.com/images/logo.png",
     "description": "Professional veterinary services in Mumbai including pet vaccination, surgery, emergency care, grooming, and home visits. Available 24/7 for your pet's health.",
     "address": {
       "@type": "PostalAddress",
@@ -81,8 +81,8 @@ function Services() {
         <meta property="og:title" content="Best Veterinary Services in Mumbai | MrigAayuvets" />
         <meta property="og:description" content="Professional veterinary care for your pets in Mumbai. 24/7 emergency services, home visits, expert vets. Book now!" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.in/services" />
-        <meta property="og:image" content="https://mrigaayuvets.in/images/logo.png" />
+        <meta property="og:url" content="https://mrigaayuvets.com/services" />
+        <meta property="og:image" content="https://mrigaayuvets.com/images/logo.png" />
 
         {/* Twitter Card Tags */}
         <meta name="twitter:card" content="summary_large_image" />
@@ -95,7 +95,7 @@ function Services() {
         </script>
 
         {/* Canonical URL */}
-        <link rel="canonical" href="https://mrigaayuvets.in/services" />
+        <link rel="canonical" href="https://mrigaayuvets.com/services" />
       </Helmet>
 
       <Navbar />
@@ -114,45 +114,15 @@ function Services() {
       </div>
 
       {/* Hero Section */}
-      <section className="relative py-16 sm:py-20 md:py-24 bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-600 text-white overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-0 left-0 w-64 h-64 bg-white rounded-full blur-3xl"></div>
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+      <section className="page-photo-hero services-photo-hero">
+        <div className="page-photo-hero-copy">
+          <span className="eyebrow">Our Services</span>
+          <h1>Complete care for every stage of life.</h1>
+          <p>From preventive care to advanced treatment, we provide compassionate veterinary services for your beloved pets.</p>
+          <Link to="/appointment" className="btn-primary">Book an appointment <span>→</span></Link>
         </div>
-
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 text-center">
-          <div className="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-4">
-            PROFESSIONAL PET CARE SERVICES
-          </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4 sm:mb-6 drop-shadow-lg">
-            🐾 Veterinary Services in Mumbai
-          </h1>
-          <p className="text-base sm:text-lg md:text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed text-blue-100">
-            Comprehensive pet healthcare from expert veterinarians — vaccination, surgery, emergency care, grooming & home visits across Mumbai
-          </p>
-
-          {/* Enhanced Stats */}
-          <div className="mt-10 sm:mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto">
-            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 hover:bg-white/20 transition transform hover:scale-105">
-              <div className="text-3xl sm:text-4xl font-bold">12+</div>
-              <div className="text-xs sm:text-sm mt-1">Services Offered</div>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 hover:bg-white/20 transition transform hover:scale-105">
-              <div className="text-3xl sm:text-4xl font-bold">24/7</div>
-              <div className="text-xs sm:text-sm mt-1">Emergency Care</div>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 hover:bg-white/20 transition transform hover:scale-105">
-              <div className="text-3xl sm:text-4xl font-bold">100%</div>
-              <div className="text-xs sm:text-sm mt-1">Home Visits</div>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 sm:p-6 hover:bg-white/20 transition transform hover:scale-105">
-              <div className="text-3xl sm:text-4xl font-bold">5000+</div>
-              <div className="text-xs sm:text-sm mt-1">Happy Pets</div>
-            </div>
-          </div>
-        </div>
+        <div className="page-photo-hero-media"><img src="/images/generated/services-hero.jpg" alt="Veterinarian caring for a dog" /></div>
       </section>
-
       {/* Services Grid Section */}
       <section className="py-12 sm:py-16 md:py-20 bg-gradient-to-b from-gray-50 via-white to-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
@@ -182,7 +152,7 @@ function Services() {
                 }`}
               >
                 {/* Image with Gradient Overlay */}
-                <div className="relative overflow-hidden h-52 sm:h-56">
+                <div className="relative overflow-hidden h-52 sm:h-56 bg-[#fbf4f1] flex items-center justify-center">
                   <div className={`absolute inset-0 bg-gradient-to-t ${
                     index % 3 === 0 ? 'from-blue-900/60' : 
                     index % 3 === 1 ? 'from-purple-900/60' : 
@@ -191,7 +161,7 @@ function Services() {
                   <img
                     src={service.image}
                     alt={`${service.title} - Veterinary Service in Mumbai | MrigAayuvets`}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out"
+                    className="w-full h-full object-contain transition-transform duration-700 ease-in-out"
                     loading="lazy"
                   />
                   <div className={`absolute top-4 right-4 bg-gradient-to-r ${

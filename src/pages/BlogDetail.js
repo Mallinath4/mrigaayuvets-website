@@ -43,7 +43,7 @@ function BlogDetail() {
       <article className="max-w-4xl mx-auto px-4 py-12">
         <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
           {blog.image && (
-            <img src={blog.image} alt={blog.title} className="w-full h-96 object-cover" />
+            <img src={blog.image} alt={blog.title} className="w-full h-96 object-contain bg-[#fbf4f1] rounded-2xl" />
           )}
 
           <div className="p-8 md:p-12">

@@ -1,0 +1,1 @@
+These images are generated for this project using OpenAI image generation, rather than downloaded stock photos. They were added as local website assets. Generated images can still be subject to applicable laws and terms; no claim of universal copyright immunity is made.

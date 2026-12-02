@@ -166,7 +166,7 @@ function Appointment() {
     "@type": "MedicalBusiness",
     "name": "MrigAayuvets Appointment Booking",
     "description": "Book veterinary appointment online in Mumbai. Home visit services for dogs, cats, birds, and exotic pets.",
-    "url": "https://mrigaayuvets.in/appointment",
+    "url": "https://mrigaayuvets.com/appointment",
     "telephone": "+918208657969",
     "address": {
       "@type": "PostalAddress",
@@ -186,13 +186,13 @@ function Appointment() {
         <meta property="og:title" content="Book Appointment | MrigAayuvets Mumbai" />
         <meta property="og:description" content="Book veterinary home visit in Mumbai. Expert care at your doorstep." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.in/appointment" />
+        <meta property="og:url" content="https://mrigaayuvets.com/appointment" />
 
         <script type="application/ld+json">
           {JSON.stringify(structuredData)}
         </script>
 
-        <link rel="canonical" href="https://mrigaayuvets.in/appointment" />
+        <link rel="canonical" href="https://mrigaayuvets.com/appointment" />
       </Helmet>
 
       <Navbar />
