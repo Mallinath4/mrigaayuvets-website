@@ -102,7 +102,7 @@ function Home(){
       <section className="hero-modern home-reveal is-visible" aria-labelledby="home-title"><div className="container hero-grid">
         <div className="hero-copy-wrap">
           <span className="hero-kicker"><span aria-hidden="true">🐾</span> Veterinary home visits in Mumbai</span>
-          <h1 id="home-title" className="hero-title">Expert pet care.<br/><em>Right at your doorstep.</em></h1>
+          <h1 id="home-title" className="hero-title">Veterinary home visits in Mumbai.<br/><em>Care for your pet, at home.</em></h1>
           <p className="hero-copy">Your pet is family, and their health deserves thoughtful attention. MrigaAayu Vets makes it easier to enquire about veterinary home visits in Mumbai, routine health checks, vaccination, preventive care and follow-up guidance for dogs and cats. Tell us what your companion needs and we’ll help you understand the next step.</p>
           <div className="hero-actions"><Link className="btn-primary" to="/appointment">Book a home visit <span aria-hidden="true">→</span></Link><a className="btn-secondary" href="https://wa.me/918208657969?text=Hello%20MrigaAayu%20Vets%2C%20I%20would%20like%20to%20enquire%20about%20a%20home%20visit." target="_blank" rel="noreferrer">Chat on WhatsApp</a></div>
           <div className="hero-note"><span><i>✓</i> Care for dogs and cats</span><span><i>✓</i> Home-visit enquiries</span><span><i>✓</i> Convenient booking</span></div>
