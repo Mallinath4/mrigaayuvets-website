@@ -276,7 +276,7 @@ function VetCheckups() {
                       <span className="text-2xl">💡</span> Take Action Today:
                     </h4>
                     <p className="text-gray-700 mb-4">
-                      Contact MrigaAayuvets to schedule your pet's routine checkup. Our caring team is available 24/7 for emergencies and ready to help you establish a preventive care plan that's right for your pet.
+                      Contact MrigaAayuvets to schedule your pet's routine checkup. Contact our team to enquire about appointment availability and preventive care options for your pet.
                     </p>
                     <a 
                       href="tel:+918208657969"

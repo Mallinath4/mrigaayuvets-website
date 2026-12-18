@@ -304,8 +304,8 @@ function XRayImaging() {
                 <a href="tel:+918208657969" className="flex items-center gap-2 text-blue-600 hover:underline">
                   📞 +91 82086 57969
                 </a>
-                <a href="mailto:Mrigaayuvets2025@gmail.com" className="flex items-center gap-2 text-blue-600 hover:underline text-sm">
-                  📧 Mrigaayuvets2025@gmail.com
+                <a href="mailto:MrigaAayu Vets2025@gmail.com" className="flex items-center gap-2 text-blue-600 hover:underline text-sm">
+                  📧 MrigaAayu Vets2025@gmail.com
                 </a>
                 <p className="flex items-center gap-2 text-gray-600">
                   📍 Mumbai, Maharashtra

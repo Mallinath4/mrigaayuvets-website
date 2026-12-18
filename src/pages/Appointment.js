@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -164,7 +163,7 @@ function Appointment() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
-    "name": "MrigAayuvets Appointment Booking",
+    "name": "MrigaAayu Vets Appointment Booking",
     "description": "Book veterinary appointment online in Mumbai. Home visit services for dogs, cats, birds, and exotic pets.",
     "url": "https://mrigaayuvets.com/appointment",
     "telephone": "+918208657969",
@@ -178,24 +177,7 @@ function Appointment() {
 
   return (
     <div className="site-page bg-gray-50 min-h-screen">
-      <Helmet>
-        <title>Book Appointment Mumbai | MrigAayuvets Home Visit | Call +91 8208657969</title>
-        <meta name="description" content="Book veterinary appointment online in Mumbai. Home visit services for dogs, cats, birds. Expert vets at your doorstep. Call +91 8208657969." />
-        <meta name="keywords" content="book vet appointment mumbai, veterinary home visit, pet doctor appointment, online vet booking, mrigaayuvets appointment" />
-
-        <meta property="og:title" content="Book Appointment | MrigAayuvets Mumbai" />
-        <meta property="og:description" content="Book veterinary home visit in Mumbai. Expert care at your doorstep." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.com/appointment" />
-
-        <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-
-        <link rel="canonical" href="https://mrigaayuvets.com/appointment" />
-      </Helmet>
-
-      <Navbar />
+<Navbar />
 
       {/* Breadcrumbs */}
       <div className="bg-white border-b">
@@ -229,7 +211,7 @@ function Appointment() {
             Expert veterinary care at your doorstep. Schedule your home visit today!
           </p>
           <p className="text-sm sm:text-base text-blue-100 max-w-2xl mx-auto">
-            Available 24/7 for emergencies • Same-day appointments • All pets welcome 🐾
+            Appointment requests for dogs and cats • Confirmation required 🐾
           </p>
 
           {/* Quick Actions */}
@@ -315,7 +297,7 @@ function Appointment() {
               <ul className="space-y-3">
                 {[
                   { icon: '🏠', text: 'Stress-free home visits' },
-                  { icon: '⚡', text: '24/7 emergency support' },
+                  { icon: '⚡', text: 'Emergency care enquiries' },
                   { icon: '🥗', text: 'Personalized nutrition & care' },
                   { icon: '👨‍⚕️', text: 'Experienced veterinarians' },
                   { icon: '💊', text: 'Modern equipment & medicines' },

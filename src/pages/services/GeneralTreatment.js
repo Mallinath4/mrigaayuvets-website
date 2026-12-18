@@ -162,7 +162,7 @@ function GeneralTreatment() {
                   </p>
                   <p className="flex items-center gap-2">
                     <span className="text-lg">📧</span>
-                    <a href="mailto:Mrigaayuvets2025@gmail.com" className="text-blue-600 hover:underline font-medium">Mrigaayuvets2025@gmail.com</a>
+                    <a href="mailto:MrigaAayu Vets2025@gmail.com" className="text-blue-600 hover:underline font-medium">MrigaAayu Vets2025@gmail.com</a>
                   </p>
                 </div>
               </div>
@@ -189,7 +189,7 @@ function GeneralTreatment() {
                 </div>
                 <div className="bg-gradient-to-br from-indigo-100 to-indigo-200 rounded-xl p-4 text-center">
                   <div className="text-3xl mb-2">⚡</div>
-                  <h4 className="font-bold text-gray-800 mb-1">24/7 Support</h4>
+                  <h4 className="font-bold text-gray-800 mb-1">Veterinary Support</h4>
                   <p className="text-sm text-gray-600">Always available</p>
                 </div>
               </div>
@@ -239,7 +239,7 @@ function GeneralTreatment() {
                   },
                   {
                     q: "What are your service hours?",
-                    a: "We're available 24/7 for consultations and emergency services."
+                    a: "Contact us to enquire about consultation availability and the right care for your pet."
                   }
                 ].map((faq, idx) => (
                   <div key={idx} className="bg-gray-50 rounded-xl p-5 hover:bg-gray-100 transition">
@@ -310,8 +310,8 @@ function GeneralTreatment() {
                 <a href="tel:+918208657969" className="flex items-center gap-2 text-blue-600 hover:underline">
                   📞 +91 82086 57969
                 </a>
-                <a href="mailto:Mrigaayuvets2025@gmail.com" className="flex items-center gap-2 text-blue-600 hover:underline text-sm">
-                  📧 Mrigaayuvets2025@gmail.com
+                <a href="mailto:MrigaAayu Vets2025@gmail.com" className="flex items-center gap-2 text-blue-600 hover:underline text-sm">
+                  📧 MrigaAayu Vets2025@gmail.com
                 </a>
                 <p className="flex items-center gap-2 text-gray-600">
                   📍 Mumbai, Maharashtra

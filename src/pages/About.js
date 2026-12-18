@@ -1,6 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -129,7 +128,7 @@ function About() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'VeterinaryCare',
-    name: 'MrigAayuvets',
+    name: 'MrigaAayu Vets',
     description: 'Compassionate veterinary care and convenient home visits for pets in Mumbai.',
     url: 'https://mrigaayuvets.com/about',
     telephone: '+918208657969',
@@ -143,14 +142,7 @@ function About() {
 
   return (
     <div className="site-page about-page bg-[#fbfaf9] text-[#29252b]">
-      <Helmet>
-        <title>About MrigAayuvets | Compassionate Veterinary Care in Mumbai</title>
-        <meta name="description" content="Learn about MrigAayuvets, our veterinary team, values and convenient home-visit pet care in Mumbai." />
-        <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
-        <link rel="canonical" href="https://mrigaayuvets.com/about" />
-      </Helmet>
-
-      <Navbar />
+<Navbar />
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-[#31243b] text-white">
@@ -182,7 +174,7 @@ function About() {
             <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-white/10 p-2 shadow-[0_24px_70px_rgba(0,0,0,.28)]">
               <img
                 src="/images/slide6.jpeg"
-                alt="Veterinary care at MrigAayuvets"
+                alt="Veterinary care at MrigaAayu Vets"
                 className="h-[290px] w-full rounded-[1.6rem] object-cover sm:h-[390px] lg:h-[450px]"
                 loading="eager"
               />
@@ -201,7 +193,7 @@ function About() {
           {[
             ['5000+', 'Pets cared for'],
             ['5+', 'Years experience'],
-            ['24/7', 'Emergency support'],
+            ['By enquiry', 'Emergency support'],
             ['Home', 'Vet visits']
           ].map(([number, label], index) => (
             <div key={label} className={`px-4 py-6 text-center sm:px-6 sm:py-7 ${index < 3 ? 'border-b border-black/[.06] sm:border-b-0 sm:border-r' : 'border-b-0'}`}>
@@ -216,13 +208,13 @@ function About() {
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10">
         <div className="grid items-center gap-10 lg:grid-cols-[.9fr_1.1fr] lg:gap-16">
           <div className="about-reveal overflow-hidden rounded-[2rem] bg-[#f0e9f3] p-3 shadow-[0_18px_50px_rgba(49,36,59,.10)]">
-            <img src="/images/home.jpeg" alt="MrigAayuvets home veterinary visit" className="h-[320px] w-full rounded-[1.5rem] object-cover sm:h-[430px]" loading="lazy" />
+            <img src="/images/home.jpeg" alt="MrigaAayu Vets home veterinary visit" className="h-[320px] w-full rounded-[1.5rem] object-cover sm:h-[430px]" loading="lazy" />
           </div>
           <div className="about-reveal">
             <span className="about-kicker">OUR STORY</span>
             <h2 className="about-heading">Veterinary care designed around your pet.</h2>
             <p className="about-copy">
-              At MrigAayuvets, we believe veterinary care should be professional without feeling intimidating. Our home-visit approach helps reduce travel and clinic stress while giving pet parents clear, practical guidance.
+              At MrigaAayu Vets, we believe veterinary care should be professional without feeling intimidating. Our home-visit approach helps reduce travel and clinic stress while giving pet parents clear, practical guidance.
             </p>
             <p className="about-copy">
               From preventive care and vaccination to treatment, nutrition and urgent support, our team focuses on what your pet needs at every stage of life.

@@ -309,7 +309,7 @@ function EmergencyCare() {
               <div className="text-center mb-4">
                 <div className="text-5xl mb-3 animate-pulse">🚨</div>
                 <h3 className="text-2xl font-bold text-red-700 mb-2">Emergency Services</h3>
-                <p className="text-gray-600 text-sm">24/7 Emergency Care Available</p>
+                <p className="text-gray-600 text-sm">Emergency Care Enquiries</p>
               </div>
               
               <a 
@@ -335,8 +335,8 @@ function EmergencyCare() {
                 <a href="tel:+918208657969" className="flex items-center gap-2 text-blue-600 hover:underline">
                   📞 +91 82086 57969
                 </a>
-                <a href="mailto:Mrigaayuvets2025@gmail.com" className="flex items-center gap-2 text-blue-600 hover:underline text-sm">
-                  📧 Mrigaayuvets2025@gmail.com
+                <a href="mailto:MrigaAayu Vets2025@gmail.com" className="flex items-center gap-2 text-blue-600 hover:underline text-sm">
+                  📧 MrigaAayu Vets2025@gmail.com
                 </a>
                 <p className="flex items-center gap-2 text-gray-600">
                   📍 Mumbai, Maharashtra

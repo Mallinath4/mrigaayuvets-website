@@ -538,9 +538,9 @@ function Vaccination() {
                   <span className="text-2xl">📞</span>
                   <span className="font-medium">+91 82086 57969</span>
                 </a>
-                <a href="mailto:Mrigaayuvets2025@gmail.com" className="flex items-center gap-3 text-gray-700 hover:text-blue-600 transition">
+                <a href="mailto:MrigaAayu Vets2025@gmail.com" className="flex items-center gap-3 text-gray-700 hover:text-blue-600 transition">
                   <span className="text-2xl">📧</span>
-                  <span className="font-medium text-sm">Mrigaayuvets2025@gmail.com</span>
+                  <span className="font-medium text-sm">MrigaAayu Vets2025@gmail.com</span>
                 </a>
                 <div className="flex items-start gap-3 text-gray-700">
                   <span className="text-2xl">📍</span>

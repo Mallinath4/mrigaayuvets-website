@@ -3,7 +3,7 @@ export const blogsData = {
     "id": "puppy_proofing",
     "route": "/blogs/puppy-proofing",
     "title": "10 Essential Puppy Proofing Tips from MrigaAayuvets",
-    "image": "/images/generated/blog-care.jpg",
+    "image": "/images/puppy.jpeg",
     "excerpt": "Create a safe and friendly environment for your new best friend...",
     "author": "Dr. Veterinary Team",
     "date": "March 10, 2024",
@@ -14,7 +14,7 @@ export const blogsData = {
     "id": "puppy_care",
     "route": "/blogs/puppy-care",
     "title": "How to take care of your Puppy and feed them?",
-    "image": "/images/generated/blog-nutrition.jpg",
+    "image": "/images/Labrador puppy.png",
     "excerpt": "The first week of the puppies' lives is the most critical...",
     "author": "Dr. Veterinary Team",
     "date": "March 12, 2024",
@@ -25,7 +25,7 @@ export const blogsData = {
     "id": "vet_checkups",
     "route": "/blogs/vet-checkups",
     "title": "Why Regular Veterinary Checkups are Important",
-    "image": "/images/generated/home-checkup.jpg",
+    "image": "/images/pet checkup.jpg",
     "excerpt": "Routine vet visits ensure your pet's long-term health...",
     "author": "Dr. Veterinary Team",
     "date": "March 14, 2024",
@@ -36,7 +36,7 @@ export const blogsData = {
     "id": "pet_nutrition",
     "route": "/blogs/pet-nutrition",
     "title": "The Ultimate Pet Nutrition Guide",
-    "image": "/images/generated/blog-health.jpg",
+    "image": "/images/generated/blog-nutrition.jpg",
     "excerpt": "Learn how to provide a balanced diet for your pet...",
     "author": "Dr. Veterinary Team",
     "date": "March 16, 2024",
@@ -47,7 +47,7 @@ export const blogsData = {
     "id": "dog_training",
     "route": "/blogs/dog-training",
     "title": "Top 5 Dog Training Tips for Beginners",
-    "image": "/images/slid3.jpg",
+    "image": "/images/Beagles Two.png",
     "excerpt": "Training your dog doesn't have to be stressful...",
     "author": "Dr. Veterinary Team",
     "date": "March 18, 2024",
@@ -58,7 +58,7 @@ export const blogsData = {
     "id": "cat_care",
     "route": "/blogs/cat-care",
     "title": "Essential Tips for Keeping Your Cat Happy",
-    "image": "/images/djsl2.jpg",
+    "image": "/images/home/cat-care.webp",
     "excerpt": "Cats require specific care and attention...",
     "author": "Dr. Veterinary Team",
     "date": "March 20, 2024",
@@ -69,7 +69,7 @@ export const blogsData = {
     "id": "senior_pet_care",
     "route": "/blogs/senior-pet-care",
     "title": "Caring for Senior Pets: What You Need to Know",
-    "image": "/images/img6.jpg",
+    "image": "/static/gallery/dogcare.jpeg",
     "excerpt": "Older pets need special care...",
     "author": "Dr. Veterinary Team",
     "date": "March 22, 2024",
@@ -80,7 +80,7 @@ export const blogsData = {
     "id": "dog_breeds",
     "route": "/blogs/dog-breeds",
     "title": "Choosing the Right Dog Breed for Your Lifestyle",
-    "image": "/images/img8.jpg",
+    "image": "/images/Golden Retriever.png",
     "excerpt": "Discover which dog breed suits your lifestyle best...",
     "author": "Dr. Veterinary Team",
     "date": "March 24, 2024",
@@ -91,7 +91,7 @@ export const blogsData = {
     "id": "pet_emergencies",
     "route": "/blogs/pet-emergencies",
     "title": "How to Handle Pet Emergencies",
-    "image": "/images/Picture1.png",
+    "image": "/static/gallery/gall10.jpeg",
     "excerpt": "Knowing how to act in an emergency can save your pet's life...",
     "author": "Dr. Veterinary Team",
     "date": "March 26, 2024",
@@ -124,7 +124,7 @@ export const servicesData = {
     "id": "general_treatment",
     "route": "/services/general-treatment",
     "title": "General Pet Treatment",
-    "image": "/images/generated/home-checkup.jpg",
+    "image": "/images/care.jpeg",
     "description": "Comprehensive general treatment services covering common health issues, medications, and follow-up care.",
     "details": "Our general treatment services cover a wide range of common pet health issues including respiratory problems, digestive issues, skin conditions, and more.",
     "benefits": [
@@ -141,7 +141,7 @@ export const servicesData = {
     "id": "deworming",
     "route": "/services/deworming",
     "title": "Pet Deworming Services",
-    "image": "/images/imgs3.jpg",
+    "image": "/images/checkup.jpeg",
     "description": "Professional deworming services with fecal analysis to keep your pets parasite-free and healthy.",
     "details": "Internal parasites are common in pets and can cause serious health problems if left untreated. Our deworming service includes fecal examination and customized treatment.",
     "benefits": [
@@ -192,7 +192,7 @@ export const servicesData = {
     "id": "dental_care",
     "route": "/services/dental-care",
     "title": "Pet Dental Care",
-    "image": "/images/Picture1.png",
+    "image": "/images/generated/home-dental.jpg",
     "description": "Comprehensive dental health services including examinations, cleaning, and disease prevention.",
     "details": "Dental health is crucial for your pet's overall wellbeing. We provide comprehensive dental care services to prevent and treat oral health issues.",
     "benefits": [
@@ -209,7 +209,7 @@ export const servicesData = {
     "id": "pet_xray",
     "route": "/services/xray-imaging",
     "title": "Mobile Pet X-Ray Services",
-    "image": "/images/imgs7.jpg",
+    "image": "/images/img2.jpeg",
     "description": "Advanced diagnostic imaging services with digital X-ray technology at your doorstep.",
     "details": "Our mobile X-ray service brings advanced diagnostic capabilities directly to your home, reducing stress for your pet while providing accurate diagnostic imaging.",
     "benefits": [
@@ -226,7 +226,7 @@ export const servicesData = {
     "id": "emergency_care",
     "route": "/services/emergency-care",
     "title": "Emergency Pet Care",
-    "image": "/images/checkup.jpeg",
+    "image": "/images/generated/home-surgery.jpg",
     "description": "Immediate veterinary response for urgent situations. Available with experienced emergency veterinarians.",
     "details": "Pet emergencies can happen at any time. Our emergency service ensures immediate veterinary care is available when your pet needs it most.",
     "benefits": [
@@ -243,7 +243,7 @@ export const servicesData = {
     "id": "nutrition_guidance",
     "route": "/services/nutrition-guidance",
     "title": "Pet Nutrition Consultation",
-    "image": "/images/generated/blog-health.jpg",
+    "image": "/images/nutriation.jpeg",
     "description": "Personalized nutrition plans tailored to your pet's age, breed, health status, and lifestyle.",
     "details": "Proper nutrition is fundamental to your pet's health and longevity. Our nutrition experts create customized dietary plans for optimal health.",
     "benefits": [
@@ -285,7 +285,7 @@ export const galleryImages = [
 // Contact Information
 export const contactInfo = {
   phone: "+91 82086 57969",
-  email: "Mrigaayuvets2025@gmail.com",
+  email: "MrigaAayu Vets2025@gmail.com",
   whatsapp: "918208657969",
   location: "Mumbai, Maharashtra, India",
   hours: {
@@ -305,8 +305,8 @@ export const socialMedia = {
 
 // Statistics
 export const statistics = {
-  happyClients: "1500+",
-  servicesProvided: "3000+",
-  yearsExperience: "5+",
-  teamMembers: "10+"
+  happyClients: "Pet families",
+  servicesProvided: "Pet care services",
+  yearsExperience: "Veterinary care",
+  teamMembers: "Meet the team"
 };

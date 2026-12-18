@@ -1,6 +1,5 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { servicesData } from '../data/siteData';
@@ -12,48 +11,19 @@ function Services() {
     window.scrollTo(0, 0);
   }, []);
 
-  // Structured Data for SEO
-  const structuredData = {
-    "@context": "https://schema.org",
-    "@type": "VeterinaryCare",
-    "name": "MrigAayuvets - Veterinary Services Mumbai",
-    "image": "https://mrigaayuvets.com/images/logo.png",
-    "description": "Professional veterinary services in Mumbai including pet vaccination, surgery, emergency care, grooming, and home visits. Available 24/7 for your pet's health.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "addressCountry": "IN"
-    },
-    "telephone": "+918208657969",
-    "priceRange": "₹₹",
-    "openingHours": "Mo-Su 00:00-23:59",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Veterinary Services",
-      "itemListElement": services.map(service => ({
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": service.title,
-          "description": service.description
-        }
-      }))
-    }
-  };
 
   const faqData = [
     {
       question: "What veterinary services do you offer in Mumbai?",
-      answer: "We offer comprehensive veterinary services including pet vaccination, surgery & treatment, emergency care 24/7, pet grooming, wellness checkups, dental care, lab tests, nutritional consultation, and home visit services across Mumbai."
+      answer: "We offer comprehensive veterinary services including pet vaccination, surgery & treatment, emergency care, pet grooming, wellness checkups, dental care, lab tests, nutritional consultation, and home visit services across Mumbai."
     },
     {
-      question: "Do you provide 24/7 emergency veterinary services?",
-      answer: "Yes! We provide round-the-clock emergency veterinary care for pets in Mumbai. Call us anytime at +91 8208657969 for urgent pet health concerns."
+      question: "How can I enquire about emergency veterinary care?",
+      answer: "For severe or life-threatening symptoms, contact an emergency veterinary hospital immediately. You may also contact our team to enquire about the support currently available."
     },
     {
       question: "Do you offer home visit veterinary services in Mumbai?",
-      answer: "Absolutely! We provide convenient home visit services across Mumbai including Andheri, Bandra, Borivali, Thane, and surrounding areas. Book a home consultation for stress-free pet care."
+      answer: "You can submit a home-visit request with your Mumbai neighbourhood and your pet’s needs. Our team will confirm whether a visit is available for your location and requested service."
     },
     {
       question: "How much do veterinary services cost in Mumbai?",
@@ -61,44 +31,18 @@ function Services() {
     },
     {
       question: "Which areas in Mumbai do you serve?",
-      answer: "We serve all major areas of Mumbai including Andheri, Bandra, Borivali, Powai, Thane, Dadar, Worli, Malad, Goregaon, and nearby localities. Home visits available across Mumbai."
+      answer: "Home-visit coverage depends on the exact address, appointment schedule and service required. Contact us with your neighbourhood to confirm availability."
     },
     {
       question: "Do I need to book an appointment for veterinary services?",
-      answer: "While walk-ins are welcome, we recommend booking an appointment to avoid waiting time. You can book via WhatsApp, phone call, or our website. Emergency cases are prioritized immediately."
+      answer: "We recommend submitting an appointment request or contacting the team before planning a visit. For urgent or life-threatening symptoms, seek immediate in-person veterinary care."
     }
   ];
 
   return (
     <div className="site-page bg-gray-50 min-h-screen">
       {/* SEO Meta Tags */}
-      <Helmet>
-        <title>Best Veterinary Services in Mumbai | Pet Care | MrigAayuvets</title>
-        <meta name="description" content="Professional veterinary services in Mumbai. Expert pet care including vaccination, surgery, emergency care 24/7, grooming, home visits. Call +91 8208657969. Mumbai\'s most trusted vet clinic." />
-        <meta name="keywords" content="veterinary services mumbai, pet doctor mumbai, vet clinic mumbai, pet vaccination mumbai, emergency vet mumbai, pet surgery mumbai, pet grooming mumbai, home vet service mumbai, 24/7 vet mumbai, best vet in mumbai" />
-
-        {/* Open Graph Tags */}
-        <meta property="og:title" content="Best Veterinary Services in Mumbai | MrigAayuvets" />
-        <meta property="og:description" content="Professional veterinary care for your pets in Mumbai. 24/7 emergency services, home visits, expert vets. Book now!" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.com/services" />
-        <meta property="og:image" content="https://mrigaayuvets.com/images/logo.png" />
-
-        {/* Twitter Card Tags */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Best Veterinary Services in Mumbai | MrigAayuvets" />
-        <meta name="twitter:description" content="Professional veterinary care for your pets in Mumbai. 24/7 emergency services available." />
-
-        {/* Structured Data */}
-        <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-
-        {/* Canonical URL */}
-        <link rel="canonical" href="https://mrigaayuvets.com/services" />
-      </Helmet>
-
-      <Navbar />
+<Navbar />
 
       {/* Breadcrumbs for SEO */}
       <div className="bg-white border-b">
@@ -118,7 +62,7 @@ function Services() {
         <div className="page-photo-hero-copy">
           <span className="eyebrow">Our Services</span>
           <h1>Complete care for every stage of life.</h1>
-          <p>From preventive care to advanced treatment, we provide compassionate veterinary services for your beloved pets.</p>
+          <p>Explore veterinary and pet-care options for dogs and cats, with home-visit availability confirmed according to your location and your pet’s needs.</p>
           <Link to="/appointment" className="btn-primary">Book an appointment <span>→</span></Link>
         </div>
         <div className="page-photo-hero-media"><img src="/images/generated/services-hero.jpg" alt="Veterinarian caring for a dog" /></div>
@@ -136,7 +80,7 @@ function Services() {
               Complete Pet Healthcare Solutions
             </h2>
             <p className="text-gray-600 text-lg max-w-3xl mx-auto">
-              From routine checkups to emergency care, we provide all veterinary services your pet needs in Mumbai
+              Explore services for routine pet healthcare and support in Mumbai. Urgent or complex conditions may require a veterinary hospital.
             </p>
           </div>
 
@@ -145,14 +89,14 @@ function Services() {
             {services.map((service, index) => (
               <article
                 key={service.id}
-                className={`group bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-3 hover:scale-105 transition-all duration-500 ease-in-out hover:shadow-2xl ${
+                className={`group mv-service-card bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 ease-out ${
                   index % 3 === 0 ? 'hover:shadow-blue-500/20' : 
                   index % 3 === 1 ? 'hover:shadow-purple-500/20' : 
                   'hover:shadow-indigo-500/20'
                 }`}
               >
                 {/* Image with Gradient Overlay */}
-                <div className="relative overflow-hidden h-52 sm:h-56 bg-[#fbf4f1] flex items-center justify-center">
+                <div className="mv-card-media relative overflow-hidden h-52 sm:h-56 bg-[#fbf4f1]">
                   <div className={`absolute inset-0 bg-gradient-to-t ${
                     index % 3 === 0 ? 'from-blue-900/60' : 
                     index % 3 === 1 ? 'from-purple-900/60' : 
@@ -160,8 +104,8 @@ function Services() {
                   } to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10`}></div>
                   <img
                     src={service.image}
-                    alt={`${service.title} - Veterinary Service in Mumbai | MrigAayuvets`}
-                    className="w-full h-full object-contain transition-transform duration-700 ease-in-out"
+                    alt={`${service.title} - Veterinary Service in Mumbai | MrigaAayu Vets`}
+                    className="mv-card-image w-full h-full object-cover transition-transform duration-700 ease-in-out"
                     loading="lazy"
                   />
                   <div className={`absolute top-4 right-4 bg-gradient-to-r ${
@@ -175,14 +119,14 @@ function Services() {
 
                 {/* Content */}
                 <div className="p-6">
-                  <h3 className={`text-xl sm:text-2xl font-bold mb-3 bg-gradient-to-r ${
+                  <h3 className={`text-xl sm:text-2xl font-semibold mb-3 bg-gradient-to-r ${
                     index % 3 === 0 ? 'from-blue-600 to-cyan-600' : 
                     index % 3 === 1 ? 'from-purple-600 to-pink-600' : 
                     'from-indigo-600 to-blue-600'
                   } bg-clip-text text-transparent`}>
                     {service.title}
                   </h3>
-                  <p className="text-gray-600 text-sm sm:text-base mb-5 leading-relaxed line-clamp-3">
+                  <p className="mv-card-description text-gray-700 text-sm sm:text-base mb-5 leading-relaxed line-clamp-3">
                     {service.description}
                   </p>
 
@@ -257,7 +201,7 @@ function Services() {
                 WHY CHOOSE US
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Mumbai's Most Trusted Veterinary Services
+                Veterinary Services for Mumbai Pet Parents
               </h2>
               <p className="text-gray-600 text-lg max-w-3xl mx-auto">
                 Your pet's health and happiness are our top priorities. Here's why pet parents trust us
@@ -280,7 +224,7 @@ function Services() {
                 },
                 {
                   icon: '⚡',
-                  title: '24/7 Emergency',
+                  title: 'Emergency Care',
                   desc: 'Round-the-clock emergency support - always available',
                   color: 'from-indigo-500 to-blue-500'
                 },
@@ -347,7 +291,7 @@ function Services() {
                 Need Immediate Pet Care? 🚨
               </h3>
               <p className="text-base sm:text-lg md:text-xl text-blue-100 mb-8 max-w-2xl mx-auto leading-relaxed">
-                Contact our expert veterinarians now for professional pet healthcare services in Mumbai. Home visits available 24/7!
+                Contact our expert veterinarians now for professional pet healthcare services in Mumbai. Enquire about home-visit availability.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

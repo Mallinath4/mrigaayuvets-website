@@ -1,4 +1,5 @@
 import React from 'react';
+import RouteSEO from './components/RouteSEO';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -32,7 +33,7 @@ import PetEmergencies from './pages/blogs/PetEmergencies';
 
 function PolicyPage({ title, children }) {
   return (
-    <div className="site-page"><div className="page-shell"><section className="page-hero"><div className="container"><span className="eyebrow">MrigAayuvets</span><h1>{title}</h1><p>Clear, simple information for pet parents.</p></div></section><section className="section"><div className="container prose-card">{children}</div></section></div></div>
+    <div className="site-page"><div className="page-shell"><section className="page-hero"><div className="container"><span className="eyebrow">MrigaAayu Vets</span><h1>{title}</h1><p>Clear, simple information for pet parents.</p></div></section><section className="section"><div className="container prose-card">{children}</div></section></div></div>
   );
 }
 
@@ -70,12 +71,13 @@ function App() {
         <Route path="/admin/login" element={<AdminLogin />} />
         <Route path="/admin" element={<Navigate to="/admin/login" replace />} />
         <Route path="/admin/dashboard" element={<AdminDashboard />} />
-        <Route path="/privacy" element={<PolicyPage title="Privacy Policy"><p>We use information submitted through this website only to respond to enquiries, appointments and service requests. We do not sell personal information.</p><h2>Contact information</h2><p>For questions about your information, contact the MrigAayuvets team through the Contact page.</p></PolicyPage>} />
+        <Route path="/privacy" element={<PolicyPage title="Privacy Policy"><p>We use information submitted through this website only to respond to enquiries, appointments and service requests. We do not sell personal information.</p><h2>Contact information</h2><p>For questions about your information, contact the MrigaAayu Vets team through the Contact page.</p></PolicyPage>} />
         <Route path="/terms" element={<PolicyPage title="Terms of Service"><p>Website content is provided for general information and does not replace professional veterinary assessment. Appointment availability, pricing and treatment plans may vary by case.</p></PolicyPage>} />
         <Route path="/refund" element={<PolicyPage title="Refund Policy"><p>Appointment and service refunds are handled case-by-case. Please contact our team as soon as possible if you need to cancel or change a booking.</p></PolicyPage>} />
         <Route path="/sitemap" element={<Navigate to="/" replace />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <RouteSEO />
     </BrowserRouter>
   );
 }

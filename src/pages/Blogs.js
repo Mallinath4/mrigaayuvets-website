@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { blogsData } from '../data/siteData';
@@ -52,12 +51,12 @@ function Blogs() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    "name": "MrigAayuvets Pet Care Blog",
+    "name": "MrigaAayu Vets Pet Care Blog",
     "description": "Expert veterinary advice, pet health tips, nutrition guides, and training tips for dogs and cats in Mumbai.",
     "url": "https://mrigaayuvets.com/blogs",
     "publisher": {
       "@type": "Organization",
-      "name": "MrigAayuvets",
+      "name": "MrigaAayu Vets",
       "logo": {
         "@type": "ImageObject",
         "url": "https://mrigaayuvets.com/images/logo.png"
@@ -71,7 +70,7 @@ function Blogs() {
       "datePublished": blog.date,
       "author": {
         "@type": "Person",
-        "name": "Dr. MrigAayuvets Team"
+        "name": "Dr. MrigaAayu Vets Team"
       }
     }))
   };
@@ -79,32 +78,7 @@ function Blogs() {
   return (
     <div className="site-page blogs-page bg-gray-50 min-h-screen">
       {/* SEO Meta Tags */}
-      <Helmet>
-        <title>Pet Care Blog & Tips Mumbai | Expert Veterinary Advice | MrigAayuvets</title>
-        <meta name="description" content="Expert pet care blog with veterinary advice, health tips, nutrition guides, and training tips for dogs and cats. Get professional pet care insights from Mumbai\'s trusted vets." />
-        <meta name="keywords" content="pet care blog, pet health tips, dog care tips, cat care tips, pet nutrition guide, pet training tips, veterinary advice mumbai, pet wellness blog, dog health blog, cat health blog" />
-
-        {/* Open Graph Tags */}
-        <meta property="og:title" content="Pet Care Blog & Tips | MrigAayuvets Mumbai" />
-        <meta property="og:description" content="Expert veterinary advice and pet care tips from Mumbai\'s trusted veterinarians. Health, nutrition, training guides for your pets." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.com/blogs" />
-
-        {/* Twitter Card Tags */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Pet Care Blog & Tips | MrigAayuvets" />
-        <meta name="twitter:description" content="Expert veterinary advice and pet care tips for healthy, happy pets." />
-
-        {/* Structured Data */}
-        <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-
-        {/* Canonical URL */}
-        <link rel="canonical" href="https://mrigaayuvets.com/blogs" />
-      </Helmet>
-
-      <Navbar />
+<Navbar />
 
       {/* Breadcrumbs */}
       <div className="bg-white border-b">
@@ -163,13 +137,13 @@ function Blogs() {
             <div className="inline-block bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6 shadow-lg">
               ⭐ FEATURED ARTICLE
             </div>
-            <article className="bg-white rounded-3xl shadow-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 hover:shadow-blue-500/20 transition-all duration-500">
-              <div className="relative overflow-hidden h-64 lg:h-auto group bg-[#fbf4f1] flex items-center justify-center">
+            <article className="mv-featured-blog bg-white rounded-3xl shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 transition-all duration-500">
+              <div className="mv-featured-blog-media relative overflow-hidden h-64 lg:h-auto group bg-[#fbf4f1]">
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-900/70 to-transparent z-10"></div>
                 <img
                   src={filteredBlogs[0].image}
-                  alt={`${filteredBlogs[0].title} - Pet Care Blog | MrigAayuvets`}
-                  className="w-full h-full object-contain transition-transform duration-700"
+                  alt={`${filteredBlogs[0].title} - Pet Care Blog | MrigaAayu Vets`}
+                  className="mv-card-image w-full h-full object-cover transition-transform duration-700"
                   loading="eager"
                 />
                 <div className="absolute top-4 left-4 bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-4 py-2 rounded-full text-xs font-bold shadow-lg z-20 flex items-center gap-1">
@@ -237,15 +211,15 @@ function Blogs() {
               {filteredBlogs.slice(1).map((blog, index) => (
                 <article
                   key={blog.id}
-                  className="group bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:-translate-y-2"
+                  className="group mv-blog-card bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500"
                 >
                   {/* Image */}
-                  <div className="relative overflow-hidden h-48 sm:h-56 bg-[#fbf4f1] flex items-center justify-center">
+                  <div className="mv-card-media relative overflow-hidden h-48 sm:h-56 bg-[#fbf4f1]">
                     <div className="absolute inset-0 bg-gradient-to-t from-gray-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
                     <img
                       src={blog.image}
-                      alt={`${blog.title} - Pet Care Blog | MrigAayuvets`}
-                      className="w-full h-full object-contain transition-transform duration-700"
+                      alt={`${blog.title} - Pet Care Blog | MrigaAayu Vets`}
+                      className="mv-card-image w-full h-full object-cover transition-transform duration-700"
                       loading="lazy"
                     />
                     {/* Category Badge */}
@@ -261,10 +235,10 @@ function Blogs() {
 
                   {/* Content */}
                   <div className="p-6">
-                    <h3 className="text-lg sm:text-xl font-bold mb-3 text-gray-900 group-hover:text-blue-600 transition-colors line-clamp-2 leading-tight">
+                    <h3 className="text-lg sm:text-xl font-semibold mb-3 text-slate-900 group-hover:text-[#bd6846] transition-colors line-clamp-2 leading-tight">
                       {blog.title}
                     </h3>
-                    <p className="text-gray-600 text-sm mb-4 line-clamp-3 leading-relaxed">
+                    <p className="text-slate-700 text-sm mb-4 line-clamp-3 leading-relaxed">
                       {blog.excerpt}
                     </p>
 

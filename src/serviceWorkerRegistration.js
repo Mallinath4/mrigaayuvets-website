@@ -24,7 +24,7 @@ export function register(config) {
 
         navigator.serviceWorker.ready.then(() => {
           console.log(
-            '🐾 MrigAayuVets PWA is being served from cache by a service worker.\n' +
+            '🐾 MrigaAayu Vets PWA is being served from cache by a service worker.\n' +
             'See https://cra.link/PWA'
           );
         });
@@ -50,7 +50,7 @@ function registerValidSW(swUrl, config) {
             if (navigator.serviceWorker.controller) {
               // New content available — notify user
               console.log(
-                '🔄 New MrigAayuVets update available. Refresh to load new version.'
+                '🔄 New MrigaAayu Vets update available. Refresh to load new version.'
               );
               if (config && config.onUpdate) {
                 config.onUpdate(registration);

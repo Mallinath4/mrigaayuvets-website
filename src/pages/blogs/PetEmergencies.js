@@ -83,7 +83,7 @@ function PetEmergencies() {
                     <a href="tel:+918208657969" className="text-4xl font-bold my-3 block hover:text-yellow-300 transition">
                       +91 82086 57969
                     </a>
-                    <p className="text-lg">Available 24/7 for immediate guidance</p>
+                    <p className="text-lg">Contact a veterinarian promptly for guidance</p>
                   </div>
 
                   <h2 className="text-3xl font-bold text-gray-800 mt-10 mb-6 border-l-4 border-red-600 pl-6">
@@ -268,7 +268,7 @@ function PetEmergencies() {
               <div className="text-center mb-4">
                 <div className="text-5xl mb-3 animate-pulse">🚨</div>
                 <h3 className="text-2xl font-bold text-red-700 mb-2">Emergency Help</h3>
-                <p className="text-gray-600 text-sm">24/7 Veterinary Support</p>
+                <p className="text-gray-600 text-sm">Veterinary Support</p>
               </div>
               <a 
                 href="tel:+918208657969"

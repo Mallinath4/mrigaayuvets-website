@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -43,8 +42,8 @@ function Gallery() {
         { _id: '4', url: '/images/slide4.jpeg', title: 'Cute Beagle Puppy', description: 'First vaccination completed successfully', category: 'dogs' },
         { _id: '5', url: '/images/slide5.jpeg', title: 'Beautiful Siamese Cat', description: 'Dental care treatment', category: 'cats' },
         { _id: '6', url: '/images/slide6.jpeg', title: 'Friendly German Shepherd', description: 'Annual health checkup', category: 'dogs' },
-        { _id: '7', url: '/images/slide7.jpeg', title: 'Colorful Macaw', description: 'Wing checkup and grooming', category: 'birds' },
-        { _id: '8', url: '/images/slide8.jpeg', title: 'Green Iguana', description: 'Routine health screening', category: 'exotic' },
+        { _id: '7', url: '/images/generated/home-story.jpg', title: 'Happy dog at home', description: 'A relaxed companion enjoying gentle care', category: 'dogs' },
+        { _id: '8', url: '/images/generated/home-checkup.jpg', title: 'Cat wellness check', description: 'A calm health check for a much-loved pet', category: 'cats' },
       ]);
     } finally {
       setLoading(false);
@@ -142,7 +141,7 @@ function Gallery() {
 
   const funFacts = [
     { icon: '🐕', title: 'Dogs Treated',   value: '2000+', color: 'from-blue-500 to-cyan-500' },
-    { icon: '🐱', title: 'Cats Cared For', value: '1500+', color: 'from-purple-500 to-pink-500' },
+    { icon: '🐱', title: 'Cat Care', value: 'At home', color: 'from-purple-500 to-pink-500' },
     { icon: '🦜', title: 'Birds Healed',   value: '300+',  color: 'from-green-500 to-emerald-500' },
     { icon: '🐾', title: 'Other Pets',     value: '200+',  color: 'from-orange-500 to-red-500' },
   ];
@@ -150,26 +149,14 @@ function Gallery() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "ImageGallery",
-    "name": "MrigAayuvets Pet Gallery",
-    "description": "Photo gallery of happy pets treated at MrigAayuvets Mumbai.",
+    "name": "MrigaAayu Vets Pet Gallery",
+    "description": "Photo gallery of happy pets treated at MrigaAayu Vets Mumbai.",
     "url": "https://mrigaayuvets.com/gallery"
   };
 
   return (
     <div className="site-page bg-gray-50 min-h-screen">
-      <Helmet>
-        <title>Pet Gallery Mumbai | Happy Patients at MrigAayuvets | Dogs, Cats Photos</title>
-        <meta name="description" content="Browse our pet gallery showcasing happy and healthy dogs, cats, birds, and other pets treated at MrigAayuvets Mumbai." />
-        <meta name="keywords" content="pet gallery mumbai, dog photos, cat photos, veterinary photos, happy pets, pet care gallery, mrigaayuvets gallery" />
-        <meta property="og:title" content="Pet Gallery | MrigAayuvets Happy Patients" />
-        <meta property="og:description" content="See our happy and healthy pet patients. Professional veterinary care in Mumbai." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.com/gallery" />
-        <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
-        <link rel="canonical" href="https://mrigaayuvets.com/gallery" />
-      </Helmet>
-
-      <Navbar />
+<Navbar />
 
       {/* Breadcrumbs */}
       <div className="bg-white border-b">

@@ -6,7 +6,7 @@ function MaintenancePage() {
       <div className="max-w-xl w-full text-center">
         <div className="text-5xl mb-6">🐾</div>
         <h1 className="text-3xl sm:text-4xl font-bold mb-4">
-          Mrigaayuvets is under maintenance
+          MrigaAayu Vets is under maintenance
         </h1>
         <p className="text-slate-300 text-base sm:text-lg mb-8">
           We are updating the website to serve pet parents better.

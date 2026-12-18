@@ -35,7 +35,7 @@ button{cursor:pointer}
 .site-nav-scrolled{border-color:var(--line);box-shadow:0 8px 28px rgba(63,42,86,.09)}
 .nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:11px;min-width:0}
-.brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:13px}
 .brand span{display:flex;flex-direction:column;min-width:0}
 .brand strong{font:800 1.16rem/1 'Plus Jakarta Sans',sans-serif;letter-spacing:-.04em}
 .brand small{color:var(--muted);font-size:.66rem;margin-top:5px;white-space:nowrap}
@@ -85,7 +85,7 @@ button{cursor:pointer}
 .floating-actions{position:fixed;right:18px;bottom:22px;z-index:95;display:flex;flex-direction:column;gap:9px}.floating-actions a{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(63,42,86,.22);font-weight:800}.floating-actions a.whatsapp{background:#e9785d}
 .mobile-bottom-bar{display:none}
 @media(max-width:900px){.desktop-nav{display:none}.menu-button{display:block}.mobile-nav{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease,border-color .22s ease;border-top:1px solid transparent}.mobile-nav.open{grid-template-rows:1fr;border-color:var(--line)}.mobile-nav-inner{overflow:hidden;display:flex;flex-direction:column;padding:0;gap:3px}.mobile-nav.open .mobile-nav-inner{padding:10px 0 16px}.mobile-nav a{padding:12px;border-radius:10px;font-weight:700;color:#665c6c}.mobile-nav a.active,.mobile-nav a:hover{background:var(--brand-soft);color:var(--brand)}.mobile-nav .nav-cta{text-align:center;color:#fff;margin-top:5px}.footer-grid{grid-template-columns:1fr 1fr}.section{padding:64px 0}.floating-actions{display:none}}
-@media(max-width:560px){.container{width:calc(100% - 24px)}.emergency-inner{min-height:38px;font-size:.68rem}.emergency-inner span{max-width:190px}.brand img{width:40px;height:40px}.brand strong{font-size:1rem}.brand small{font-size:.57rem}.nav-inner{min-height:68px}.page-hero{padding:48px 0 42px}.page-hero h1{font-size:clamp(2rem,10vw,2.7rem)}.section{padding:52px 0}.section-heading{margin-bottom:26px}.section-heading h2{font-size:clamp(1.8rem,8vw,2.35rem)}.prose-card{padding:20px;border-radius:16px}.footer-grid{grid-template-columns:1fr;gap:30px;padding:48px 0}.footer-bottom-inner{padding:14px 0;flex-direction:column;align-items:flex-start}.footer-actions a{flex:1;text-align:center}.mobile-bottom-bar{position:fixed;display:grid;grid-template-columns:1fr 1fr;left:0;right:0;bottom:0;z-index:100;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:7px;gap:7px;box-shadow:0 -8px 25px rgba(63,42,86,.12);padding-bottom:max(7px,env(safe-area-inset-bottom))}.mobile-bottom-bar a{display:flex;justify-content:center;align-items:center;min-height:44px;border-radius:10px;font-weight:800;font-size:.88rem}.mobile-bottom-bar a:first-child{background:var(--brand);color:#fff}.mobile-bottom-bar a:last-child{background:var(--accent-soft);color:var(--accent-dark)}body{padding-bottom:62px}}
+@media(max-width:560px){.container{width:calc(100% - 24px)}.emergency-inner{min-height:38px;font-size:.68rem}.emergency-inner span{max-width:190px}.brand img{width:42px;height:42px}.brand strong{font-size:1rem}.brand small{font-size:.57rem}.nav-inner{min-height:68px}.page-hero{padding:48px 0 42px}.page-hero h1{font-size:clamp(2rem,10vw,2.7rem)}.section{padding:52px 0}.section-heading{margin-bottom:26px}.section-heading h2{font-size:clamp(1.8rem,8vw,2.35rem)}.prose-card{padding:20px;border-radius:16px}.footer-grid{grid-template-columns:1fr;gap:30px;padding:48px 0}.footer-bottom-inner{padding:14px 0;flex-direction:column;align-items:flex-start}.footer-actions a{flex:1;text-align:center}.mobile-bottom-bar{position:fixed;display:grid;grid-template-columns:1fr 1fr;left:0;right:0;bottom:0;z-index:100;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:7px;gap:7px;box-shadow:0 -8px 25px rgba(63,42,86,.12);padding-bottom:max(7px,env(safe-area-inset-bottom))}.mobile-bottom-bar a{display:flex;justify-content:center;align-items:center;min-height:44px;border-radius:10px;font-weight:800;font-size:.88rem}.mobile-bottom-bar a:first-child{background:var(--brand);color:#fff}.mobile-bottom-bar a:last-child{background:var(--accent-soft);color:var(--accent-dark)}body{padding-bottom:62px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 /* Unified typography */
@@ -93,3 +93,63 @@ body, button, input, textarea, select { font-family: 'DM Sans', system-ui, sans-
 h1, h2, h3, h4, h5, h6, .brand strong, .page-hero h1, .hero-title {
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
 }
+
+/* Brighter, cleaner page surfaces throughout the website */
+.site-page{background:#fff!important}
+.site-page main{background:#fff}
+.site-page main>.section{background-color:#fff}
+.site-page main>.section:nth-of-type(even){background-color:#fffdfc}
+.site-page .page-hero{background:linear-gradient(135deg,#fff 0%,#fff8f5 58%,#faf7ff 100%)}
+.site-page .prose-card,.site-page .service-card,.site-page .blog-card{background:#fff}
+.home-page .home-why-section,
+.home-page .home-process-section,
+.home-page .home-faq-section,
+.home-page .home-photo-story,
+.home-page .home-preparation-section{background:#fff!important}
+.home-page .area-card{background:linear-gradient(125deg,#fff 0%,#fff9f6 100%)}
+.home-page .trust-strip{background:#fff}
+
+/* Christmas offer popup — shown on the homepage once every seven days */
+.christmas-offer-backdrop{position:fixed;inset:0;z-index:500;display:grid;place-items:center;padding:20px;background:rgba(25,27,34,.58);backdrop-filter:blur(7px);animation:christmasFadeIn .24s ease both}
+.christmas-offer-modal{position:relative;width:min(100%,480px);overflow:hidden;padding:42px 38px 30px;text-align:center;border:1px solid rgba(255,255,255,.82);border-radius:28px;background:radial-gradient(circle at 50% 0%,#fff1e9 0,transparent 42%),linear-gradient(145deg,#fff 0%,#fffaf7 100%);box-shadow:0 28px 90px rgba(15,20,30,.3);animation:christmasModalIn .32s cubic-bezier(.2,.8,.2,1) both}
+.christmas-offer-modal:before,.christmas-offer-modal:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;pointer-events:none;opacity:.5}
+.christmas-offer-modal:before{top:-86px;left:-65px;background:#dcefe5}.christmas-offer-modal:after{right:-75px;bottom:-88px;background:#ffe0d2}
+.christmas-offer-close{position:absolute;z-index:2;right:14px;top:12px;width:38px;height:38px;border:0;border-radius:50%;background:#fff;color:#5d5361;font-size:26px;line-height:1;box-shadow:0 3px 14px rgba(40,30,45,.1)}
+.christmas-offer-sparkles{color:#c28a4b;font-size:1.15rem;letter-spacing:.28em;margin-bottom:12px}
+.christmas-offer-icon{font-size:2.5rem;line-height:1.2;margin-bottom:12px;filter:drop-shadow(0 5px 8px rgba(80,60,35,.12))}
+.christmas-offer-kicker{display:inline-block;padding:7px 12px;border-radius:99px;background:#edf5ef;color:#37664b;font-size:.7rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.christmas-offer-modal h2{position:relative;margin:15px 0 12px;color:#2d2036;font:800 clamp(1.8rem,5vw,2.25rem)/1.12 'Plus Jakarta Sans',sans-serif;letter-spacing:-.045em}
+.christmas-offer-modal>p{position:relative;margin:0 auto 22px;max-width:380px;color:#6b6270;font-size:.96rem;line-height:1.75}
+.christmas-offer-cta{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:13px 18px;border-radius:14px;background:#3f2a56;color:#fff;font-weight:800;box-shadow:0 10px 22px rgba(63,42,86,.2);transition:transform .2s ease,background .2s ease}
+.christmas-offer-cta:hover{transform:translateY(-2px);background:#2d1d3f}
+.christmas-offer-later{position:relative;margin-top:12px;padding:9px 16px;border:0;background:transparent;color:#786f7c;font-size:.88rem;font-weight:700}
+.christmas-offer-later:hover{color:#3f2a56}
+.christmas-offer-footnote{position:relative;margin-top:8px;color:#9a919d;font-size:.72rem}
+@keyframes christmasFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes christmasModalIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:520px){.christmas-offer-backdrop{padding:14px}.christmas-offer-modal{padding:38px 22px 24px;border-radius:23px}.christmas-offer-modal h2{font-size:1.8rem}.christmas-offer-modal>p{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.christmas-offer-backdrop,.christmas-offer-modal{animation:none}}
+
+/* Festive campaign content enhancements */
+.christmas-offer-modal{padding-top:38px}
+.christmas-offer-perks{position:relative;display:grid;grid-template-columns:1fr;gap:8px;max-width:330px;margin:0 auto 15px;text-align:left}
+.christmas-offer-perks span{display:block;padding:9px 13px;border:1px solid #f0e5df;border-radius:12px;background:rgba(255,255,255,.82);color:#403447;font-size:.86rem;font-weight:750}
+.christmas-offer-note{position:relative;margin:0 auto 19px!important;color:#756777!important;font-size:.86rem!important;line-height:1.55!important}
+@media(min-width:420px){.christmas-offer-perks{grid-template-columns:1fr 1fr}.christmas-offer-perks span:last-child{grid-column:1/-1;text-align:center}}
+
+
+/* Refined Christmas popup palette: cranberry, champagne and evergreen accents */
+.christmas-offer-modal{background:radial-gradient(circle at 50% 0%,rgba(255,224,210,.95) 0,transparent 43%),linear-gradient(150deg,#fff 0%,#fff8f4 58%,#fffdf7 100%);border:1px solid #f4d8cf}
+.christmas-offer-modal:before{background:#f4d5d2;opacity:.72}
+.christmas-offer-modal:after{background:#f7e6bd;opacity:.72}
+.christmas-offer-sparkles{color:#bd8a38}
+.christmas-offer-kicker{background:#f8e6e2;color:#963e4c;letter-spacing:.11em}
+.christmas-offer-modal h2{color:#30243a}
+.christmas-offer-modal h2 em{display:inline;color:#a83f50;font-style:normal}
+.christmas-offer-modal>p{color:#625867}
+.christmas-offer-perks span{border-color:#f0d9d3;background:#fff;color:#403447;box-shadow:0 4px 12px rgba(105,54,60,.045)}
+.christmas-offer-cta{background:linear-gradient(105deg,#9f3549 0%,#762b49 100%);box-shadow:0 10px 24px rgba(139,48,70,.24)}
+.christmas-offer-cta:hover{background:linear-gradient(105deg,#842b3e 0%,#61213b 100%)}
+.christmas-offer-later{color:#786b73}
+.christmas-offer-later:hover{color:#9f3549}
+.christmas-offer-footnote{color:#8e8087}

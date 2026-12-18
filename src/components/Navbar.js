@@ -20,12 +20,12 @@ function Navbar() {
 
   return (
     <>
-      <div className="emergency-strip"><div className="container emergency-inner"><span>24/7 emergency support for pets</span><a href="tel:+918208657969">Call +91 82086 57969</a></div></div>
+      <div className="emergency-strip"><div className="container emergency-inner"><span>Veterinary home visits across Mumbai</span><a href="tel:+918208657969">Call +91 82086 57969</a></div></div>
       <header className={`site-nav ${scrolled ? 'site-nav-scrolled' : ''}`}>
         <div className="container nav-inner">
-          <Link to="/" className="brand" aria-label="MrigAayuvets home">
-            <img src="/images/logo.png" alt="MrigAayuvets logo" />
-            <span><strong>MrigAayuvets</strong><small>Veterinary care at your doorstep</small></span>
+          <Link to="/" className="brand" aria-label="MrigaAayu Vets home">
+            <img src="/images/generated/mrigaayuvets-logo-mark.webp" alt="MrigaAayu Vets logo" />
+            <span><strong>MrigaAayu Vets</strong><small>Veterinary care at your doorstep</small></span>
           </Link>
           <nav className="desktop-nav" aria-label="Primary navigation">
             {links.map(([label, path]) => <Link key={path} to={path} className={location.pathname === path ? 'active' : ''}>{label}</Link>)}
@@ -41,8 +41,8 @@ function Navbar() {
         </div>
       </header>
       <div className="floating-actions" aria-label="Quick contact actions">
-        <a href="tel:+918208657969" aria-label="Call MrigAayuvets">☎</a>
-        <a className="whatsapp" href="https://wa.me/918208657969" target="_blank" rel="noreferrer" aria-label="WhatsApp MrigAayuvets">✆</a>
+        <a href="tel:+918208657969" aria-label="Call MrigaAayu Vets">☎</a>
+        <a className="whatsapp" href="https://wa.me/918208657969" target="_blank" rel="noreferrer" aria-label="WhatsApp MrigaAayu Vets">✆</a>
       </div>
       <div className="mobile-bottom-bar" aria-label="Quick appointment actions">
         <a href="tel:+918208657969">Call now</a>

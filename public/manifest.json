@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "short_name": "MrigAayuVets",
-  "name": "MrigAayuVets - Veterinary Home Services Mumbai",
-  "description": "Emergency Pet Care & Home Visit Services in Mumbai",
+  "short_name": "MrigaAayu Vets",
+  "name": "MrigaAayu Vets - Veterinary Home Visits Mumbai",
+  "description": "Veterinary home visit enquiries and pet care support for dogs and cats in Mumbai.",
   "icons": [
     {
       "src": "favicon-96x96.png",
@@ -44,8 +44,12 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "theme_color": "#14b8a6",
-  "background_color": "#ffffff",
+  "theme_color": "#203d5a",
+  "background_color": "#fffaf5",
   "orientation": "portrait-primary",
-  "categories": ["medical", "health", "pets"]
+  "categories": [
+    "medical",
+    "health",
+    "pets"
+  ]
 }

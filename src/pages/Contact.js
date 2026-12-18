@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -94,7 +93,7 @@ function Contact() {
   const faqs = [
     {
       q: 'What are your emergency service hours?',
-      a: 'We provide 24/7 emergency veterinary services. You can call us anytime at +91 8208657969 or reach out via WhatsApp for immediate assistance.'
+      a: 'For urgent concerns, contact a veterinary hospital or emergency provider immediately. You can call or WhatsApp MrigaAayu Vets to enquire about available support.'
     },
     {
       q: 'Do you provide home visit services?',
@@ -151,62 +150,15 @@ function Contact() {
 
   const serviceAreas = [
     'Andheri', 'Bandra', 'Dadar', 'Worli', 'Goregaon', 'Versova',
-              'tilaknagar', 'Santacruz', 'Juhu', 'Versova', 'Vile Parle', 'Matunga',
-              'Marines', 'Byculla', 'Tardeo', 'Ghatkopar', 'Chembur', 'Kemps Corner'
+              'Tilak Nagar', 'Santacruz', 'Juhu', 'Versova', 'Vile Parle', 'Matunga',
+              'Marine Lines', 'Byculla', 'Tardeo', 'Ghatkopar', 'Chembur', 'Kemps Corner'
   ];
 
-  // Structured Data for SEO
-  const structuredData = {
-    "@context": "https://schema.org",
-    "@type": "VeterinaryCare",
-    "name": "MrigAayuvets",
-    "description": "Contact MrigAayuvets for veterinary services in Mumbai. 24/7 emergency care, home visits, expert vets. Call +91 8208657969.",
-    "url": "https://mrigaayuvets.com/contact",
-    "telephone": "+918208657969",
-    "email": "mrigaayuvets2025@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "addressCountry": "IN"
-    },
-    "openingHours": "Mo-Su 00:00-23:59",
-    "availableService": [
-      {
-        "@type": "Service",
-        "name": "Emergency Veterinary Care"
-      },
-      {
-        "@type": "Service",
-        "name": "Home Visit Services"
-      }
-    ]
-  };
 
   return (
     <div className="site-page bg-gray-50 min-h-screen">
       {/* SEO Meta Tags */}
-      <Helmet>
-        <title>Contact MrigAayuvets Mumbai | 24/7 Emergency Vet | Call +91 8208657969</title>
-        <meta name="description" content="Contact MrigAayuvets for professional veterinary care in Mumbai. 24/7 emergency services, home visits across Mumbai. Call +91 8208657969 or WhatsApp now." />
-        <meta name="keywords" content="contact vet mumbai, veterinary contact number, emergency vet mumbai, pet doctor contact, mrigaayuvets contact, vet home visit mumbai" />
-
-        {/* Open Graph Tags */}
-        <meta property="og:title" content="Contact MrigAayuvets | 24/7 Emergency Veterinary Care Mumbai" />
-        <meta property="og:description" content="Get in touch with Mumbai\'s trusted veterinary service. Emergency care available 24/7. Call +91 8208657969." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://mrigaayuvets.com/contact" />
-
-        {/* Structured Data */}
-        <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-
-        {/* Canonical URL */}
-        <link rel="canonical" href="https://mrigaayuvets.com/contact" />
-      </Helmet>
-
-      <Navbar />
+<Navbar />
 
       {/* Breadcrumbs */}
       <div className="bg-white border-b">
@@ -231,10 +183,10 @@ function Contact() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 text-center">
           <div className="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-4">
-            WE ARE HERE TO HELP 24/7
+            WE ARE HERE TO HELP
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4 sm:mb-6 drop-shadow-lg">
-            Contact MrigAayuvets 📞
+            Contact MrigaAayu Vets 📞
           </h1>
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed mb-8">
             Available anytime for your pet's health needs. Expert care is just a call or message away!
@@ -252,7 +204,7 @@ function Contact() {
               Call Now
             </a>
             <a
-              href="https://wa.me/918208657969?text=Hello%20MrigAayuvets!%20I%20need%20help%20with%20my%20pet."
+              href="https://wa.me/918208657969?text=Hello%20MrigaAayu Vets!%20I%20need%20help%20with%20my%20pet."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto bg-green-500 hover:bg-green-600 text-white font-bold px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-105 inline-flex items-center justify-center gap-2 text-sm sm:text-base group"
@@ -265,7 +217,7 @@ function Contact() {
           {/* Stats */}
           <div className="mt-10 flex flex-wrap justify-center gap-6 sm:gap-8">
             <div className="bg-white/10 backdrop-blur-sm rounded-xl px-6 py-3">
-              <div className="text-2xl font-bold">24/7</div>
+              <div className="text-2xl font-bold">Call us</div>
               <div className="text-xs text-blue-100">Available</div>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-xl px-6 py-3">
@@ -343,7 +295,7 @@ function Contact() {
                   </svg>
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900 text-sm sm:text-base">📞 24/7 Phone Support</p>
+                  <p className="font-bold text-gray-900 text-sm sm:text-base">📞 Phone Support</p>
                   <a href="tel:+918208657969" className="text-blue-600 hover:text-blue-800 font-bold text-base sm:text-lg">
                     +91 8208657969
                   </a>
@@ -377,7 +329,7 @@ function Contact() {
                 </div>
                 <div>
                   <p className="font-bold text-gray-900 text-sm sm:text-base">⏰ Working Hours</p>
-                  <p className="text-gray-600 text-xs sm:text-sm font-semibold">24/7 Emergency Services</p>
+                  <p className="text-gray-600 text-xs sm:text-sm font-semibold">Emergency Care Enquiries</p>
                   <p className="text-gray-500 text-xs">Regular: 9:00 AM - 8:00 PM</p>
                   <p className="text-gray-500 text-xs">Emergency: Always Available</p>
                 </div>
@@ -575,7 +527,7 @@ function Contact() {
           {/* Phone */}
           <div className="bg-gradient-to-br from-blue-500 to-indigo-600 text-white p-6 sm:p-8 rounded-2xl text-center hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:scale-105">
             <div className="text-4xl sm:text-5xl mb-3 animate-pulse">📞</div>
-            <h4 className="font-bold mb-2 text-base sm:text-lg">24/7 Phone Call</h4>
+            <h4 className="font-bold mb-2 text-base sm:text-lg">Call Our Team</h4>
             <p className="text-xs sm:text-sm text-blue-100 mb-4">Speak directly with our vets anytime</p>
             <a 
               href="tel:+918208657969" 
@@ -606,10 +558,10 @@ function Contact() {
               SERVICE COVERAGE
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              We Serve All Mumbai Areas
+              Mumbai Service Locations
             </h2>
             <p className="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto">
-              Professional home visit veterinary services available across all Mumbai localities
+              Home-visit requests are considered across Mumbai. Coverage depends on your exact location, service required and appointment availability.
             </p>
           </div>
 
@@ -627,7 +579,7 @@ function Contact() {
 
           <div className="mt-8 text-center">
             <p className="text-gray-600 text-sm mb-4">
-              Don\'t see your area? <span className="font-semibold">We likely cover it too!</span>
+              Don't see your area? <span className="font-semibold">Ask us to confirm availability.</span>
             </p>
             <a
               href="https://wa.me/918208657969?text=Hi!%20Do%20you%20provide%20services%20in%20my%20area?"
